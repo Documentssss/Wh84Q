@@ -1,0 +1,66 @@
+name: Gerar Receita HTML
+
+on:
+  workflow_dispatch:
+    inputs:
+      codigo_receita:
+        description: 'Código da receita (ex: 12AQS98)'
+        required: true
+        default: '12AQS98'
+      medico:
+        description: 'Nome do médico'
+        required: true
+        default: 'Dr. Luiz Henrique Santiago'
+      atestado:
+        description: 'Texto do atestado'
+        required: true
+        default: 'Atesto para os devidos fins que o paciente necessita de 01 (um) dia de afastamento de suas atividades laborais por motivo de doença CID A09'
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Renderizar HTML e definir nome padrão
+        env:
+          CODIGO_RECEITA: ${{ inputs.codigo_receita }}
+          MEDICO: ${{ inputs.medico }}
+          ATESTADO: ${{ inputs.atestado }}
+        run: |
+          python3 - <<'EOF'
+          import html, os, pathlib, re
+
+          codigo_raw = os.environ["CODIGO_RECEITA"].strip()
+          codigo_safe = re.sub(r"[^A-Za-z0-9_-]", "", codigo_raw)
+          if not codigo_safe:
+              raise SystemExit("Código da receita inválido após sanitização.")
+
+          nome_arquivo = f"Receita_{codigo_safe}.html"
+
+          tpl = pathlib.Path("template.html").read_text(encoding="utf-8")
+          out = (
+              tpl.replace("{{CODIGO_RECEITA}}", html.escape(codigo_raw))
+                 .replace("{{MEDICO}}", html.escape(os.environ["MEDICO"].strip()))
+                 .replace("{{ATESTADO}}", html.escape(os.environ["ATESTADO"].strip()))
+          )
+
+          # Se quiser salvar em subpasta, troque para: pathlib.Path("receitas") / nome_arquivo
+          dest = pathlib.Path(nome_arquivo)
+          dest.write_text(out, encoding="utf-8")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"arquivo={dest.as_posix()}\n")
+          EOF
+        id: render
+
+      - name: Commit e push
+        run: |
+          ARQUIVO="${{ steps.render.outputs.arquivo }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$ARQUIVO"
+          git commit -m "feat: adiciona $ARQUIVO"
+          git push
