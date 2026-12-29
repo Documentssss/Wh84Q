@@ -1,0 +1,292 @@
+[
+  {
+    "pagina": 1,
+    "nome": "nome",
+    "rotulo": "Nome",
+    "tipo": "texto",
+    "rect": [
+      62,
+      96,
+      310,
+      112
+    ],
+    "tamanho_fonte": 10,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "data_hora",
+    "rotulo": "Data e hora",
+    "tipo": "texto",
+    "rect": [
+      389,
+      97,
+      525,
+      112
+    ],
+    "tamanho_fonte": 8.5,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "cpf",
+    "rotulo": "CPF",
+    "tipo": "texto",
+    "rect": [
+      56,
+      109,
+      250,
+      124
+    ],
+    "tamanho_fonte": 10,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "data_nascimento",
+    "rotulo": "Data de nascimento",
+    "tipo": "texto",
+    "rect": [
+      139,
+      122,
+      300,
+      137
+    ],
+    "tamanho_fonte": 10,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "qt_dia",
+    "rotulo": "Quantidade de dias",
+    "tipo": "texto",
+    "rect": [
+      315.4,
+      177.8,
+      359.8,
+      191.8
+    ],
+    "tamanho_fonte": 11,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "qt_dia_n",
+    "rotulo": "Quantidade de dias por extenso",
+    "tipo": "texto",
+    "rect": [
+      366.6,
+      177.8,
+      426.6,
+      191.8
+    ],
+    "tamanho_fonte": 11,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "cid",
+    "rotulo": "CID",
+    "tipo": "texto",
+    "rect": [
+      402,
+      195.8,
+      500,
+      209.8
+    ],
+    "tamanho_fonte": 11,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "nome_medico",
+    "rotulo": "Nome do médico",
+    "tipo": "texto",
+    "rect": [
+      209.5,
+      673.3,
+      274.5,
+      683.3
+    ],
+    "tamanho_fonte": 6.5,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "nro_crm",
+    "rotulo": "Número do CRM",
+    "tipo": "texto",
+    "rect": [
+      317.1,
+      673.3,
+      390,
+      683.3
+    ],
+    "tamanho_fonte": 7.5,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "pagina": 1,
+    "nome": "cod_receita",
+    "rotulo": "Código da receita",
+    "tipo": "texto",
+    "rect": [
+      181.2,
+      683.3,
+      280,
+      693.3
+    ],
+    "tamanho_fonte": 7.5,
+    "largura_borda": 0,
+    "cor_preenchimento": [
+      1,
+      1,
+      1
+    ],
+    "cor_texto": [
+      0,
+      0,
+      0
+    ],
+    "cor_borda": [
+      1,
+      1,
+      1
+    ]
+  }
+]
