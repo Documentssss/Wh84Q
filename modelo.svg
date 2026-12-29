@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="755.90552"
+   height="1133.8583"
+   viewBox="0 0 755.90552 1133.8583"
+   sodipodi:docname="modelo.svg"
+   inkscape:export-filename="..\OneDrive\Desktop\Cópia de Yasmin Miranda.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="602.06427"
+       y="131.63947"
+       width="100.8408"
+       height="13.412323"
+       id="rect38" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath2">
+      <path
+         d="M 2.7042952e-8,1.0724317e-6 H 1 V 1.0000009 H 2.7042952e-8 Z"
+         id="path2" />
+    </clipPath>
+    <color-profile
+       inkscape:label="sRGB"
+       name="sRGB"
+       xlink:href="data:application/vnd.iccprofile;base64,AAAB4GxjbXMEIAAAbW50clJHQiBYWVogB+IAAwAUAAkADgAdYWNzcE1TRlQAAAAAc2F3c2N0cmwAAAAAAAAAAAAAAAAAAPbWAAEAAAAA0y1oYW5keem/Vlo+AbaDI4VVRvdPqgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKZGVzYwAAAPwAAAAkY3BydAAAASAAAAAid3RwdAAAAUQAAAAUY2hhZAAAAVgAAAAsclhZWgAAAYQAAAAUZ1hZWgAAAZgAAAAUYlhZWgAAAawAAAAUclRSQwAAAcAAAAAgZ1RSQwAAAcAAAAAgYlRSQwAAAcAAAAAgbWx1YwAAAAAAAAABAAAADGVuVVMAAAAIAAAAHABzAFIARwBCbWx1YwAAAAAAAAABAAAADGVuVVMAAAAGAAAAHABDAEMAMAAAWFlaIAAAAAAAAPbWAAEAAAAA0y1zZjMyAAAAAAABDD8AAAXd///zJgAAB5AAAP2S///7of///aIAAAPcAADAcVhZWiAAAAAAAABvoAAAOPIAAAOPWFlaIAAAAAAAAGKWAAC3iQAAGNpYWVogAAAAAAAAJKAAAA+FAAC2xHBhcmEAAAAAAAMAAAACZmkAAPKnAAANWQAAE9AAAApb"
+       id="color-profile1" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath12">
+      <path
+         d="M 5.4481537e-8,-2.0954437e-7 H 0.94696473 V 0.94580297 H 5.4481537e-8 Z"
+         id="path12" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.0065371"
+     inkscape:cx="252.35037"
+     inkscape:cy="402.86644"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="dt_consulta">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="755.90552"
+       height="1133.8583"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="g1"
+     inkscape:groupmode="layer"
+     inkscape:label="1">
+    <g
+       id="g2">
+      <image
+         width="1"
+         height="1"
+         style="image-rendering:optimizeSpeed"
+         preserveAspectRatio="none"
+         xlink:href="data:image/png;base64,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"
+         transform="matrix(369.78211,0,0,86.718813,184.27155,18.184707)"
+         id="image2"
+         clip-path="url(#clipPath2)" />
+    </g>
+    <g
+       id="g3">
+      <path
+         id="path3"
+         d="M 0,0 H 496.06 V 1 H 0 Z"
+         style="fill:#cccccc icc-color(sRGB, 0.79998779, 0.79998779, 0.79998779);fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="matrix(1.3329999,0,0,1.3329999,37.878008,924.35501)" />
+    </g>
+    <g
+       id="g4"
+       style="display:inline">
+      <text
+         id="text4"
+         xml:space="preserve"
+         transform="translate(37.829589,142.022)"><tspan
+           id="tspan4"
+           style="font-variant:normal;font-weight:bold;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.14933281 0.14933281 0.14933372 0.14933281"
+           y="0">Nome:</tspan></text>
+      <text
+         id="text5"
+         xml:space="preserve"
+         transform="translate(85.023482,142.022)"><tspan
+           id="tspan5"
+           style="font-variant:normal;font-weight:bold;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           y="0"> </tspan></text>
+    </g>
+    <g
+       id="g5">
+      <text
+         id="text6"
+         xml:space="preserve"
+         transform="translate(425.02533,142.9376)"><tspan
+           id="tspan6"
+           style="font-variant:normal;font-weight:bold;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.14933281 0.14933462 0.14933325 0.14933462 0.14933325 0.14933281 0.14933325 0.14933462 0.14933006 0.14932962 0.14933644"
+           y="0">Data e hora:</tspan></text>
+      <text
+         id="text7"
+         xml:space="preserve"
+         transform="translate(513.0978,142.9376)"><tspan
+           id="tspan7"
+           style="font-variant:normal;font-weight:bold;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           y="0"> </tspan></text>
+    </g>
+    <g
+       id="g10" />
+    <g
+       id="dt_consulta"
+       inkscape:label="aa">
+      <g
+         id="g7"
+         transform="translate(12.91557)">
+        <text
+           id="text10"
+           xml:space="preserve"
+           transform="translate(598.41436,142.9808)"><tspan
+             id="tspan10"
+             style="font-variant:normal;font-weight:normal;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+             x="0"
+             y="0"> </tspan></text>
+      </g>
+      <g
+         id="g34"
+         inkscape:label="aa">
+        <text
+           id="text8"
+           xml:space="preserve"
+           transform="translate(515.4784,142.9808)"
+           inkscape:label="dt_consulta"
+           style="display:inline"><tspan
+             id="tspan8"
+             style="font-variant:normal;font-weight:normal;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+             x="0"
+             dx="0 -0.074666403 -0.074666403 -0.074665487 -0.074666403 -0.074666403 -0.074665487 -0.074666403 -0.074666403 -0.07466276"
+             y="0">24/12/2026 - 06:34:25 </tspan></text>
+        <text
+           xml:space="preserve"
+           id="text38"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:10.6667px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38);display:inline;fill:#000000" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000"
+           x="661.1778"
+           y="137.10376"
+           id="text40"><tspan
+             sodipodi:role="line"
+             id="tspan40"
+             x="661.1778"
+             y="137.10376"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:8px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal">(GMT-3)</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g12">
+      <image
+         width="1"
+         height="1"
+         style="image-rendering:optimizeSpeed"
+         preserveAspectRatio="none"
+         xlink:href="data:image/png;base64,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"
+         transform="matrix(79.537648,0,0,79.537648,73.034053,849.12815)"
+         id="image12"
+         clip-path="url(#clipPath12)" />
+    </g>
+    <g
+       id="g13">
+      <text
+         id="text13"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,148.35339,867.03769)"><tspan
+           id="tspan13"
+           style="font-variant:normal;font-weight:bold;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.059999999 -0.060000729 -0.060001459 -0.059999999"
+           y="0">MEMED</tspan></text>
+      <text
+         id="text14"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,190.74566,867.03769)"><tspan
+           id="tspan14"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.0599989 -0.059999269 -0.0599989 -0.059999999 -0.060001459 -0.060000729 -0.059997439 -0.059997439 -0.060000729 -0.0599989 -0.060000729 -0.0599989 -0.059997439 -0.060000729 -0.060000729 -0.060006589 -0.059995241 -0.060000729 -0.059997439 -0.060000729 -0.059996162 -0.0599989 -0.060000729 -0.0599989 -0.060000729 -0.059996162 -0.060000729 -0.059996162 -0.0599989 -0.060000729 -0.059996162 -0.0599989 -0.059997439 -0.059996162 -0.060000729 -0.0599989 -0.059999269 -0.05999634 -0.0599989 -0.05999634 -0.060000729 -0.060000729"
+           y="0"> - Acesso à sua receita digital via QR Code</tspan></text>
+    </g>
+    <g
+       id="g14">
+      <text
+         id="text15"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,148.35339,880.41547)"><tspan
+           id="tspan15"
+           style="font-variant:normal;font-weight:bold;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.059999999 -0.060000371 -0.059999269 -0.060000729 -0.060000729 -0.0599989 -0.059998538 -0.060000729 -0.060000729 -0.059999269 -0.059997071 -0.0599989 -0.059997071 -0.06000293 -0.060000729 -0.05999817 -0.060000729 -0.060000729 -0.0599989 -0.059997071 -0.059997071 -0.0599989 -0.059997071 -0.060000729 -0.0599989 -0.060000729 -0.0599989 -0.059997071 -0.059997071 -0.0599989 -0.059997071 -0.060000729 -0.059997071 -0.060000729 -0.0599989 -0.059997071 -0.05999817 -0.060000729 -0.060000729 -0.060000729 -0.059997071 -0.059995241 -0.060000729 -0.0599989 -0.059997071 -0.059997071 -0.0599989 -0.060000729 -0.059997071 -0.059997071 -0.060000729 -0.05999817 -0.060000729 -0.060000729 -0.059997071 -0.0599989 -0.060000729 -0.059997071 -0.060000729 -0.0599989 -0.060000729 -0.059997071"
+           y="0">Atendimento oferecido pela unidade presente no endereço abaixo:</tspan></text>
+    </g>
+    <g
+       id="g15">
+      <text
+         id="text16"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,148.35339,893.79325)"><tspan
+           id="tspan16"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.059999999 -0.059999999 -0.059999999 -0.0599989 -0.059999999 -0.060000729 -0.059999269 -0.060000729 -0.060000729 -0.0599989 -0.060000729 -0.060000729 -0.0599989 -0.060003661 -0.059996162 -0.060000729 -0.0599989 -0.059999999 -0.06000293 -0.060000729 -0.060000729 -0.059997439 -0.059992678 -0.0599989 -0.0599989 -0.060000729 -0.060000729 -0.060000729 -0.0599989 -0.059995241 -0.0599989 -0.05999634 -0.060000729 -0.060000729 -0.0599989 -0.059995241 -0.060000729 -0.0599989 -0.0599989 -0.059999999 -0.060000729 -0.059996162 -0.060000729 -0.060000729 -0.059997439 -0.060000729 -0.0599989 -0.060010619 -0.0599989 -0.059999999 -0.05999634 -0.0599989 -0.0599989 -0.060000729 -0.060000729 -0.060000729 -0.060000729 -0.060000729 -0.059995241 -0.060000729 -0.060000729"
+           y="0">Av. Barão do Rio Branco, 461 - Centro, Palhoça - SC, 88130-101</tspan></text>
+    </g>
+    <g
+       id="g16">
+      <text
+         id="text17"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,148.35339,907.17102)"><tspan
+           id="tspan17"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           y="0">A</tspan></text>
+      <text
+         id="text18"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,155.94433,907.17102)"><tspan
+           id="tspan18"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.059999999 -0.060000371 -0.059999999 -0.060000729 -0.059998538 -0.060000729 -0.060000729 -0.0599989 -0.060000729 -0.059999999 -0.05999634 -0.060003661 -0.0599989 -0.060000729 -0.059996162 -0.06000293 -0.060000729 -0.060000729 -0.0599989 -0.060000729 -0.0599989 -0.060000729 -0.059992678 -0.059995241"
+           y="0">ssinado digitalmente por </tspan></text>
+      <text
+         id="text19"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,281.97447,907.17102)"
+         inkscape:label="medico"><tspan
+           id="tspan19"
+           style="font-variant:normal;font-weight:bold;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.05999634 -0.05999817 -0.060000729 -0.0599989 -0.0599989 -0.05999634 -0.060000729 -0.059997071 -0.0599989 -0.060000729 -0.060000729 -0.060000729 -0.0599989 -0.059999999 -0.060000729 -0.05999817 -0.060000729"
+           y="0">Dra. Denisey Varas</tspan></text>
+      <text
+         id="text20"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,384.83047,907.17102)"><tspan
+           id="tspan20"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           y="0"> </tspan></text>
+      <text
+         id="text21"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,387.96087,907.17102)"><tspan
+           id="tspan21"
+           style="font-variant:normal;font-weight:bold;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.059995241 -0.060014281 -0.05999634 -0.05999634 -0.05999561 -0.0599989 -0.059999999 -0.05999634"
+           y="0">- CRM SC </tspan></text>
+      <text
+         id="text22"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,474.45394,907.17102)"
+         style="display:inline"><tspan
+           id="tspan22"
+           style="font-variant:normal;font-weight:bold;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           y="0"> </tspan></text>
+    </g>
+    <g
+       id="g22">
+      <text
+         id="text23"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,148.35339,920.5488)"><tspan
+           id="tspan23"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.059999999 -0.059999269 -0.05999963 -0.060000729 -0.060000729 -0.0599989 -0.059999269 -0.060000729 -0.060000729 -0.059999269 -0.06000293 -0.060000729 -0.059997439 -0.060003661 -0.060000729 -0.06000293 -0.0599989"
+           y="0">Token (Farmácia): </tspan></text>
+      <text
+         id="text24"
+         xml:space="preserve"
+         transform="matrix(0.9555556,0,0,0.9555556,244.16886,920.5488)"
+         inkscape:label="cod_receita"><tspan
+           id="tspan24"
+           style="font-variant:normal;font-weight:bold;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.0600022 -0.05999634 -0.059997071 -0.059999999 -0.059994869 -0.059999999 -0.060000729"
+           y="0">WDFEWS1A</tspan></text>
+    </g>
+    <g
+       id="g24">
+      <text
+         id="text25"
+         xml:space="preserve"
+         transform="matrix(0.77778752,0,0,0.77778752,55.578642,937.36945)"><tspan
+           id="tspan25"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.28799999 0.11999927 0 0.12000037 0.11999963 0.11999927 0.23999926 0.12000037 0.12000037 0.12 0.12 0.12000293 0.12 0.12 0.12000146"
+           y="0">Para validação d</tspan></text>
+      <text
+         id="text26"
+         xml:space="preserve"
+         transform="matrix(0.77778752,0,0,0.77778752,126.27019,937.36945)"><tspan
+           id="tspan26"
+           style="font-variant:normal;font-weight:normal;font-size:12px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.12 0.12000293 0.12000146 0.12 0.12000146 0.12 0.12000732 0.11999488 0.11999195 0.11999707 0.11999195 0.11999195 0.11999377 -0.28799707 0.11999377 0.11999377 0.11999195 0.11999377 0.11999195 0.11999195 0.11999488 0.11999195 0.11999488 0.11999488 0.11999195 0.11999743 0.11999652 0.11999195 0.11999377 0.11999195 0.11999377 0.11999652 0.11999195 0.11999652 0.11999377 0.11999195 0 0.11999414 0.11999377 0.11999195 0.11999195 0.11999377 0.11999341 0.11999634 0.11999743 0.11999634 0.11999341 0.11999634 0.11999268 0.11999377 0.11999488 0.11999195 0.11999195 0.11999377 0.11999652 0.11999195 0.11999195 0.11999377 0.11999195 0.11999488 0.11999652 0.11999707 0.11999195 0.11999377 0.11999195 0.11999377 -0.09601099 -0.2879945 0.11999195 0.11999743 0.11999652 0.11999195 0.11999195 0.11999195 0.11999488 0.11999195 0.11999195 0.11999377 0.11999195 0.11999195 0.11999377 -1.3199759 0.11999195 -0.2880249 0.11999195 0.11999195 0.11999377 0.12002783 -0.32400438 0.11999195 0.51602381 0.12002783 0.11999195 0.11999488 0.11999652 0.11999195 0.12002783 0.11999377 0.11999488 0.11999195 0.11999195 0.11999377 0.11999652 0.11999195 0.11999195 0.11999377 0.11999195 0.11999195 0.11999377 0.12002783 0.11999195 0.11999488 0.12002783 -0.39599928"
+           y="0">este documento, é necessária a leitura do QR-CODE contido acima e averiguação do Token (Farmácia) contido no mesmo.</tspan></text>
+    </g>
+    <g
+       id="g26">
+      <a
+         id="a34"
+         transform="translate(-84.301729,-65.33384)">
+        <text
+           id="nome"
+           xml:space="preserve"
+           style="display:inline"
+           x="167.67668"
+           y="206.65332"><tspan
+             id="tspan27"
+             style="font-variant:normal;font-weight:normal;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+             x="167.67668"
+             dx="0 0.14933325 0.14933281 0.14933077 0.14933644 0.14933644 0.14933644 0.14933372 0.14933325 0.14933281 0.14933077 0.14933644 0.14932916 0.14932552 0.14932552 0.14933077 0.14933077 0.14933372 0.14932916 0.14934056 0.14933918 0.14932916 0.14932734 0.14934056 0.14933077 0.14932916"
+             y="206.65332"> Sidney Alan Silva Martins</tspan></text>
+      </a>
+    </g>
+    <g
+       id="g27">
+      <text
+         id="text28"
+         xml:space="preserve"
+         transform="translate(36.889396,158.57685)"><tspan
+           id="tspan28"
+           style="font-variant:normal;font-weight:bold;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.14933281 0.14933281 0.14933462"
+           y="0">CPF:</tspan></text>
+    </g>
+    <g
+       id="g28">
+      <text
+         id="text29"
+         xml:space="preserve"
+         transform="translate(74.686789,158.18907)"
+         inkscape:label="cpf"><tspan
+           id="tspan29"
+           style="font-variant:normal;font-weight:normal;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.14933281 0.14933281 0.14933281 0.14933325 0.14933281 0.14933281 0.14933644 0.14933325 0.14933644 0.14933644 0.14933644 0.14933509 0.14933644"
+           y="0">065.205.772-19</tspan></text>
+    </g>
+    <g
+       id="g29">
+      <text
+         id="text30"
+         xml:space="preserve"
+         transform="translate(37.091383,175.90267)"><tspan
+           id="tspan30"
+           style="font-variant:normal;font-weight:bold;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.14933281 0.14933462 0.14933325 0.14933462 0.14933325 0.14933462 0.14933281 0.14933325 0.14933006 0.14933644 0.14933644 0.14933644 0.14933325 0.14933372 0.14933644 0.14933006 0.14932734 0.14933006"
+           y="0">Data de nascimento:</tspan></text>
+    </g>
+    <g
+       id="g30">
+      <text
+         id="text31"
+         xml:space="preserve"
+         transform="translate(186.33073,176.04365)"
+         inkscape:label="dt_nasc"><tspan
+           id="tspan31"
+           style="font-variant:normal;font-weight:normal;font-size:14.93px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 -0.074666403 -0.074666403 -0.074665487 -0.074666403 -0.074666403 -0.074665487 -0.074666403 -0.074666403 -0.07466276"
+           y="0">15/07/2002</tspan></text>
+    </g>
+    <g
+       id="g31">
+      <text
+         id="text32"
+         xml:space="preserve"
+         transform="translate(304.03463,210.55307)"><tspan
+           id="tspan32"
+           style="font-variant:normal;font-weight:bold;font-size:16px;font-family:Arial;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="0"
+           dx="0 0.16000098 0.16 0.16 0.16 0.15999901 0.16 0.16000098 0.15999708 0.16000195 0.15999901 0.16 0.15999708 0.16000195 0.16"
+           y="0">Atestado Médico</tspan></text>
+    </g>
+    <g
+       id="g32"
+       transform="translate(-0.9935054,-0.9935054)" />
+    <g
+       id="g40"
+       transform="translate(34.423205,-4.9176008)">
+      <text
+         id="text33"
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums;display:inline"
+         x="15.670177"
+         y="245.96016"><tspan
+           id="tspan33"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="15.670177"
+           y="245.96016">Atesto para os devidos fins que o paciente necessita de </tspan></text>
+      <text
+         id="text34"
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums"
+         x="116.97982"
+         y="269.38312"><tspan
+           id="tspan34"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;fill-rule:nonzero;stroke:none"
+           x="116.97982"
+           dx="0 0.43200293 0.16000195 -0.11199756 0.1600039 0.16000561 0.16 0.16 0.16 0.16 0.1600039 0.16000195 0.16000561 0.3200039 0.16 0.16 0 0.16000293 0.16000561 0.1600039 0.16000195 0.16 0.16 0.16000684 0.16000195 0.16000684 0.16 0.16000195 -0.11199756 -0.38400292 0.16 0.16000195 0.16 0.16 0.16000195 0.16 0.16 0.16 0.16 0.1600039 0.16 0.16000195 0.16000585 0.16000195 0.16000585"
+           y="269.38312">atividades laborais por motivo de doença CID </tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums;writing-mode:lr-tb;direction:ltr;fill:#000000"
+         x="413.82425"
+         y="245.96016"
+         id="text35"
+         inkscape:label="dias"><tspan
+           sodipodi:role="line"
+           id="tspan35"
+           x="413.82425"
+           y="245.96016">01 (um) dia </tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums;writing-mode:lr-tb;direction:ltr;fill:#000000"
+         x="494.34561"
+         y="245.96016"
+         id="text36"><tspan
+           sodipodi:role="line"
+           id="tspan36"
+           x="494.34561"
+           y="245.96016">de afastamento de suas</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:lining-nums proportional-nums;writing-mode:lr-tb;direction:ltr;fill:#000000"
+         x="448.04102"
+         y="269.38312"
+         id="cid"><tspan
+           sodipodi:role="line"
+           id="tspan37"
+           x="448.04102"
+           y="269.38312">M54.5</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.4666672px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;stroke:none"
+       x="442.60666"
+       y="907.07043"
+       id="crm"><tspan
+         sodipodi:role="line"
+         id="tspan38"
+         x="442.60666"
+         y="907.07043"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.4666672px;font-family:Arial;-inkscape-font-specification:'Arial, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;fill:#000000 icc-color(sRGB, 0, 0, 0);fill-opacity:1;stroke:none">33668</tspan></text>
+  </g>
+</svg>
